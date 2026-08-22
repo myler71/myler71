@@ -31,6 +31,7 @@ I turn AI research into working products — from dental diagnostic computer vis
 | :--- | :--- | :--- |
 | 🦷 [**Ora-AI**](https://github.com/myler71/Ora-AI) | Clinical dental workspace — EfficientNet CNN diagnostics, LangGraph multi-agent RAG, FDI odontogram, full EHR | React · TypeScript · FastAPI · TensorFlow |
 | 🛒 [**productIQ**](https://github.com/myler71/productIQ) | AI retail decision engine — 7 decision engines, bilingual AR/EN, deterministic Pandas + Groq LLM reasoning | FastAPI · LangChain · Pandas |
+| ✈️ [**Turbomind-AI**](https://github.com/myler71/Turbomind-AI) | Predictive maintenance for turbofan engines — XGBoost RUL prediction, SHAP explainability, MLflow tracking, RAG assistant (FAISS + Groq) | XGBoost · SHAP · MLflow · Streamlit |
 | 🩺 [**MedAtlas**](https://github.com/myler71/MedAtlas) | Clinical RAG platform — dental + orthopedics + pharmaceutical documentation retrieval | Docker · RAG |
 | 🔬 [**Oral-Disease-YOLOxEfficientNet**](https://github.com/myler71/Oral-Disease-YOLOxEfficientNet) | Dual-model dental image analysis — EfficientNetB0 classification + YOLOv8n detection in one API | YOLO · EfficientNet · FastAPI |
 
