@@ -16,10 +16,10 @@ I turn AI research into working products — from dental diagnostic computer vis
 ┌─────────────────────────────────────────────────────────────────────────┐
 │                          CURRENT FOCUS                                  │
 ├───────────────────────────────┬─────────────────────────────────────────┤
-│ 🤖 Agentic LLM Systems        │ 🦷 Medical AI (Dental Diagnostics)      │
+│ 🤖 Agentic LLM Systems        │ 🦷 Medical AI (Dental Diagnostics)     │
 │ LangGraph · MCP · Multi-agent │ CNN Classification · Object Detection   │
 ├───────────────────────────────┼─────────────────────────────────────────┤
-│ 🔍 Production RAG Pipelines   │ 📊 Deterministic + LLM Hybrid Systems   │
+│ 🔍 Production RAG Pipelines   │ 📊 Deterministic + LLM Hybrid Systems  │
 │ Vector Search · Live Web      │ "Code does the math, LLM does the       │
 │                               │  reasoning"                             │
 └───────────────────────────────┴─────────────────────────────────────────┘
