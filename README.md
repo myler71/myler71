@@ -60,21 +60,6 @@ I turn AI research into working products — from dental diagnostic computer vis
 
 </div>
 
-## 📊 GitHub Stats
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=myler71&show_icons=true&theme=radical&hide_border=true" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=myler71&show_icons=true&default_theme=github&hide_border=true" />
-    <img height="165" src="https://github-readme-stats.vercel.app/api?username=myler71&show_icons=true&hide_border=true" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=myler71&layout=compact&theme=radical&hide_border=true" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=myler71&layout=compact&default_theme=github&hide_border=true" />
-    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=myler71&layout=compact&hide_border=true" />
-  </picture>
-</div>
-
 ---
 
 <div align="center">
