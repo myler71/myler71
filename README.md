@@ -13,7 +13,7 @@ diagnostics across healthcare, retail and industrial maintenance.
 
 | Project | What it does | Stack |
 |---|---|---|
-| **[Ora-AI](https://github.com/myler71/Ora-AI)** | Clinical dental AI — EfficientNet CNN diagnostics (6 pathologies), LangGraph multi-agent RAG, FDI odontogram, full EHR | React 18 · TypeScript · Express · MongoDB · FastAPI · TensorFlow |
+| **[Ora-AI](https://github.com/myler71/Ora-AI)** · [Live Review ↗](https://ora-ai-egy.vercel.app/) | Clinical dental AI — EfficientNet CNN diagnostics (6 pathologies), LangGraph multi-agent RAG, FDI odontogram, full EHR | React 18 · TypeScript · Express · MongoDB · FastAPI · TensorFlow |
 | **[Turbomind-AI](https://github.com/myler71/Turbomind-AI)** | Predictive maintenance — XGBoost RUL + SHAP explainability, MLflow, FAISS + Groq RAG assistant | Python · XGBoost · SHAP · MLflow · Streamlit |
 | **[ProductIQ](https://github.com/myler71/productIQ)** | Bilingual retail decision engine — 7 decision engines, deterministic Pandas + LangChain/Groq reasoning | FastAPI · LangChain · Groq · Docker |
 | **[Oral-Disease-YOLOxEfficientNet](https://github.com/myler71/Oral-Disease-YOLOxEfficientNet)** | Dual-model dental imaging API — classification + detection in one call | TensorFlow · YOLOv8 · FastAPI |
