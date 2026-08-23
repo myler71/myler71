@@ -6,7 +6,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-marwan--ammar--myler71-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/marwan-ammar-myler71)
 [![Email](https://img.shields.io/badge/Email-marwanammar71@gmail.com-EA4335?style=for-the-badge&logo=gmail)](mailto:marwanammar71@gmail.com)
 
-I build AI systems that ship — LLM agents, RAG platforms and computer-vision
+I always build solutions that ship — LLM agents, RAG platforms and computer-vision
 diagnostics across healthcare, retail and industrial maintenance.
 
 ## 🚀 Flagship Projects
