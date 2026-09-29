@@ -32,10 +32,9 @@ industrial maintenance.
 - **Backend & Full-Stack** — FastAPI (Async, Pydantic v2) · Express.js · Node.js · TypeScript · React 18 · Vite · Tailwind CSS 4 · REST APIs · JWT Auth · RBAC
 - **Databases & Cloud** — PostgreSQL · pgvector · MongoDB · Redis · SQLAlchemy · Pandas · NumPy · SQL · Docker · Docker Compose · AWS (SageMaker, Rekognition, EC2, S3) · Vercel · GitHub Actions
 
-
 ## 🏆 Awards & Hackathons
 
-**Orange × INSTANT Hackathon — 2nd Place** · **Manus Egypt Hackathon** — national AI hackathons building agentic products under competition time limits.
+**AI Hackathons — Rank 2, Menoufia Governorate** (final score 93, top 5 teams) — CREATIVA Innovation Hubs × ITIDA × TIEC × Orange Digital Center × INSTANT, 16–20 Aug 2026 · 40 hours of practical AI solution development · **Manus Egypt Hackathon**
 
 ## 🎓 Certifications
 
