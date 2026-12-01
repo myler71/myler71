@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 18" width="100%" aria-hidden="true">
+  <defs>
+    <linearGradient id="d-base" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#34D399" stop-opacity="0.35"/>
+      <stop offset="50%" stop-color="#22D3EE" stop-opacity="0.5"/>
+      <stop offset="75%" stop-color="#C4CB79" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#C4CB79" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="d-beam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#6EE7B7" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="d-glow">
+      <feGaussianBlur stdDeviation="2"/>
+    </filter>
+  </defs>
+  <rect x="0" y="8.5" width="1200" height="1.5" fill="url(#d-base)"/>
+  <rect y="7.5" width="220" height="3.5" rx="1.75" fill="url(#d-beam)" filter="url(#d-glow)">
+    <animate attributeName="x" values="-220;1200" dur="4.2s" repeatCount="indefinite"/>
+  </rect>
+</svg>

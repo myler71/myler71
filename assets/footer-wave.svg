@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 116" width="100%" role="img" aria-label="Marwan Ammar footer wave">
+  <defs>
+    <linearGradient id="f-bg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#070B10"/>
+      <stop offset="50%" stop-color="#0A1418"/>
+      <stop offset="100%" stop-color="#0C1613"/>
+    </linearGradient>
+    <linearGradient id="w1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.22"/>
+      <stop offset="50%" stop-color="#22D3EE" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#C4CB79" stop-opacity="0.22"/>
+    </linearGradient>
+    <linearGradient id="w2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#C4CB79" stop-opacity="0.16"/>
+      <stop offset="50%" stop-color="#34D399" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0.16"/>
+    </linearGradient>
+    <clipPath id="f-clip">
+      <rect width="1200" height="116" rx="14"/>
+    </clipPath>
+  </defs>
+  <style>
+    .f-mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+  </style>
+  <g clip-path="url(#f-clip)">
+    <rect width="1200" height="116" fill="url(#f-bg)"/>
+
+    <g opacity="0.9">
+      <path fill="url(#w1)">
+        <animate attributeName="d" dur="8s" repeatCount="indefinite"
+          values="
+            M0,62 C240,26 420,96 660,58 C900,20 1050,82 1200,52 L1200,116 L0,116 Z;
+            M0,54 C220,92 460,24 700,66 C920,96 1060,28 1200,60 L1200,116 L0,116 Z;
+            M0,62 C240,26 420,96 660,58 C900,20 1050,82 1200,52 L1200,116 L0,116 Z
+          "/>
+      </path>
+      <path fill="url(#w2)">
+        <animate attributeName="d" dur="11s" repeatCount="indefinite"
+          values="
+            M0,74 C280,98 520,38 780,72 C980,96 1100,48 1200,70 L1200,116 L0,116 Z;
+            M0,68 C260,40 500,98 760,58 C960,34 1110,88 1200,64 L1200,116 L0,116 Z;
+            M0,74 C280,98 520,38 780,72 C980,96 1100,48 1200,70 L1200,116 L0,116 Z
+          "/>
+      </path>
+    </g>
+
+    <text x="600" y="54" text-anchor="middle" class="f-mono" font-size="12.5" fill="#E2E8F0" letter-spacing="2.6">
+      BUILD GROUNDED SYSTEMS · SHIP PRODUCTS THAT LAST
+    </text>
+    <text x="600" y="79" text-anchor="middle" class="f-mono" font-size="11" fill="#6EE7B7" letter-spacing="1.4">
+      MARWAN AMMAR · MARWANAMMAR.VERCEL.APP
+    </text>
+
+    <rect x="0.75" y="0.75" width="1198.5" height="114.5" rx="13.5" fill="none" stroke="#1C2E33" stroke-width="1.5"/>
+  </g>
+</svg>

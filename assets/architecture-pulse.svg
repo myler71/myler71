@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 185" width="100%" role="img" aria-label="How Marwan Ammar Architects Production AI Systems">
+  <defs>
+    <linearGradient id="p-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#080D12"/>
+      <stop offset="100%" stop-color="#0C1517"/>
+    </linearGradient>
+    <linearGradient id="track" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.35"/>
+      <stop offset="50%" stop-color="#22D3EE" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#C4CB79" stop-opacity="0.45"/>
+    </linearGradient>
+    <filter id="p-glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <path id="flow-1" d="M 272 96 L 320 96"/>
+    <path id="flow-2" d="M 564 96 L 612 96"/>
+    <path id="flow-3" d="M 856 96 L 904 96"/>
+  </defs>
+
+  <style>
+    .s-sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; }
+    .s-mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+  </style>
+
+  <rect width="1200" height="185" rx="14" fill="url(#p-bg)" stroke="#1C2E33" stroke-width="1.2"/>
+
+  <!-- Section kicker -->
+  <text x="32" y="30" class="s-mono" font-size="11" fill="#6EE7B7" letter-spacing="1.8">END-TO-END PRODUCTION AI ARCHITECTURE</text>
+  <line x1="366" y1="26" x2="1168" y2="26" stroke="#1E3136" stroke-width="1"/>
+
+  <!-- Connecting tracks -->
+  <g stroke="url(#track)" stroke-width="2" stroke-dasharray="4 4" fill="none">
+    <use href="#flow-1"/>
+    <use href="#flow-2"/>
+    <use href="#flow-3"/>
+  </g>
+
+  <!-- Animated flow pulses -->
+  <circle r="3.5" fill="#34D399" filter="url(#p-glow)">
+    <animateMotion dur="1.6s" repeatCount="indefinite"><mpath href="#flow-1"/></animateMotion>
+  </circle>
+  <circle r="3.5" fill="#22D3EE" filter="url(#p-glow)">
+    <animateMotion dur="1.6s" begin="0.55s" repeatCount="indefinite"><mpath href="#flow-2"/></animateMotion>
+  </circle>
+  <circle r="3.5" fill="#C4CB79" filter="url(#p-glow)">
+    <animateMotion dur="1.6s" begin="1.1s" repeatCount="indefinite"><mpath href="#flow-3"/></animateMotion>
+  </circle>
+
+  <!-- Stage 1 -->
+  <g transform="translate(28, 46)">
+    <rect width="244" height="114" rx="11" fill="#0F1920" stroke="#1E3A36" stroke-width="1.2"/>
+    <rect x="0" y="0" width="244" height="3" rx="1.5" fill="#34D399"/>
+    <text x="16" y="26" class="s-mono" font-size="10.5" fill="#34D399" font-weight="700">01 · RETRIEVE &amp; GROUND</text>
+    <text x="16" y="51" class="s-sans" font-size="14.5" fill="#F1F5F9" font-weight="700">Hybrid &amp; Graph RAG</text>
+    <text x="16" y="74" class="s-sans" font-size="12" fill="#94A3B8">pgvector · FAISS · BM25 + RRF</text>
+    <text x="16" y="94" class="s-sans" font-size="12" fill="#94A3B8">Citation Guards · Tavily · MCP</text>
+  </g>
+
+  <!-- Stage 2 -->
+  <g transform="translate(320, 46)">
+    <rect width="244" height="114" rx="11" fill="#0F1920" stroke="#1B3945" stroke-width="1.2"/>
+    <rect x="0" y="0" width="244" height="3" rx="1.5" fill="#22D3EE"/>
+    <text x="16" y="26" class="s-mono" font-size="10.5" fill="#22D3EE" font-weight="700">02 · REASON &amp; DEBATE</text>
+    <text x="16" y="51" class="s-sans" font-size="14.5" fill="#F1F5F9" font-weight="700">Multi-Agent Workflows</text>
+    <text x="16" y="74" class="s-sans" font-size="12" fill="#94A3B8">LangGraph · Supervisor / Debate</text>
+    <text x="16" y="94" class="s-sans" font-size="12" fill="#94A3B8">HITL Gates · Tool Calling · Groq</text>
+  </g>
+
+  <!-- Stage 3 -->
+  <g transform="translate(612, 46)">
+    <rect width="244" height="114" rx="11" fill="#0F1920" stroke="#2D3A2A" stroke-width="1.2"/>
+    <rect x="0" y="0" width="244" height="3" rx="1.5" fill="#A3E635"/>
+    <text x="16" y="26" class="s-mono" font-size="10.5" fill="#BEF264" font-weight="700">03 · PERCEIVE &amp; VERIFY</text>
+    <text x="16" y="51" class="s-sans" font-size="14.5" fill="#F1F5F9" font-weight="700">Vision &amp; Explainable ML</text>
+    <text x="16" y="74" class="s-sans" font-size="12" fill="#94A3B8">YOLOv8 · EfficientNet · OpenCV</text>
+    <text x="16" y="94" class="s-sans" font-size="12" fill="#94A3B8">XGBoost · SHAP · Eval Suites</text>
+  </g>
+
+  <!-- Stage 4 -->
+  <g transform="translate(904, 46)">
+    <rect width="268" height="114" rx="11" fill="#0F1920" stroke="#3B3D24" stroke-width="1.2"/>
+    <rect x="0" y="0" width="268" height="3" rx="1.5" fill="#C4CB79"/>
+    <text x="16" y="26" class="s-mono" font-size="10.5" fill="#DDE29A" font-weight="700">04 · SHIP &amp; OBSERVE</text>
+    <text x="16" y="51" class="s-sans" font-size="14.5" fill="#F1F5F9" font-weight="700">Full-Stack &amp; Cloud Ops</text>
+    <text x="16" y="74" class="s-sans" font-size="12" fill="#94A3B8">FastAPI · React · TypeScript · Go</text>
+    <text x="16" y="94" class="s-sans" font-size="12" fill="#94A3B8">Docker · Redis · AWS · Vercel</text>
+  </g>
+</svg>
