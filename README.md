@@ -118,12 +118,6 @@
 
 <img src="./assets/divider.svg" alt="" width="100%" />
 
-## 🧠 Engineering Stack
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=py,ts,go,js,react,nextjs,vite,tailwind,fastapi,nodejs,express,postgres,mongodb,redis,tensorflow,pytorch,opencv,docker,aws,vercel,githubactions&perline=11&theme=dark" alt="Tech Stack Icons" />
-</div>
-
 <br />
 
 | Discipline | Tools & Frameworks |
